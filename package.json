@@ -1,5 +1,5 @@
 {
-  "name": "bitcoin",
+  "name": "ton",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -27,6 +27,6 @@
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
-    "@okxweb3/coin-bitcoin": "github:fish-yan/coin-bitcoin"
+    "@okxweb3/coin-ton": "github:fish-yan/coin-ton"
   }
 }

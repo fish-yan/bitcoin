@@ -1,4 +1,5 @@
 import { SignTxParams, cloneObject } from '@okxweb3/coin-base';
+import { TonWallet, TestTonWallet } from '@okxweb3/coin-ton'
 import {
     BtcWallet,
     TBtcWallet,

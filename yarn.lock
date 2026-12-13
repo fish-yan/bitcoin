@@ -1271,23 +1271,27 @@
   resolved "https://registry.npmjs.org/@noble/secp256k1/-/secp256k1-1.7.1.tgz"
   integrity sha512-hOUk6AyBFmqVrv7k5WAw/LpszxVbj9gGN4JRkIX52fdFAj1UA61KXmZDvqVEm+pOyec3+fIeZB02LYa/pWOArw==
 
-"@okxweb3/coin-base@^1.0.5":
+"@okxweb3/coin-base@^1.0.0":
   version "1.0.7"
   resolved "https://registry.npmjs.org/@okxweb3/coin-base/-/coin-base-1.0.7.tgz"
   integrity sha512-Wb9yB7YNZ4XdqikCyEe73eYZAa4gQEfLcuSqLJS+B5U11zLnJwbc8eYuqZzL+F7d1QSHrDwAehDqiBibzYga7A==
   dependencies:
     "@okxweb3/crypto-lib" "^1.0.0"
 
-"@okxweb3/coin-bitcoin@github:fish-yan/coin-bitcoin":
-  version "1.0.12"
-  resolved "git+ssh://git@github.com/fish-yan/coin-bitcoin.git#bb09c663e7f4cbf2a4134c95000e56d7e1c93a9c"
+"@okxweb3/coin-ton@github:fish-yan/coin-ton":
+  version "1.0.3"
+  resolved "git+ssh://git@github.com/fish-yan/coin-ton.git#69044770f64d33378dedbec544ca23e3ca6c9eb6"
   dependencies:
-    "@okxweb3/coin-base" "^1.0.5"
-    "@okxweb3/crypto-lib" "^1.0.1"
-    big-integer "1.6.36"
-    varint "^6.0.0"
+    "@okxweb3/coin-base" "^1.0.0"
+    "@okxweb3/crypto-lib" "^1.0.0"
+    crypto "^1.0.1"
+    jssha "^3.3.1"
+    prando "^6.0.1"
+    symbol.inspect "^1.0.3"
+    tonweb-mnemonic "1.0.1"
+    tweetnacl "^1.0.3"
 
-"@okxweb3/crypto-lib@^1.0.0", "@okxweb3/crypto-lib@^1.0.1":
+"@okxweb3/crypto-lib@^1.0.0":
   version "1.0.1"
   resolved "https://registry.npmjs.org/@okxweb3/crypto-lib/-/crypto-lib-1.0.1.tgz"
   integrity sha512-sHzKFefA042yn6/KzTHmK4XqGrCKoykltcpMaZjEEywCFCocS1r8sD/GBcELQC4JP3kIvd2tbW+tzMO8UOv1kQ==
@@ -1847,11 +1851,6 @@ base64-js@^1.3.1:
   resolved "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz"
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
-big-integer@1.6.36:
-  version "1.6.36"
-  resolved "https://registry.npmjs.org/big-integer/-/big-integer-1.6.36.tgz"
-  integrity sha512-t70bfa7HYEA1D9idDbmuv7YbsbVkQ+Hp+8KFSul4aE5e/i1bjCNIRYJZlA8Q8p0r9T8cF/RVvwUgRA//FydEyg==
-
 bigint-conversion@^2.3.0:
   version "2.4.3"
   resolved "https://registry.npmjs.org/bigint-conversion/-/bigint-conversion-2.4.3.tgz"
@@ -2245,6 +2244,11 @@ crypto-js@^3.3.0:
   version "3.3.0"
   resolved "https://registry.npmjs.org/crypto-js/-/crypto-js-3.3.0.tgz"
   integrity sha512-DIT51nX0dCfKltpRiXV+/TVZq+Qq2NgF4644+K7Ttnla7zEzqc+kjJyiB96BHNyUTBxyjzRcZYpUdZa+QAqi6Q==
+
+crypto@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.npmjs.org/crypto/-/crypto-1.0.1.tgz"
+  integrity sha512-VxBKmeNcqQdiUQUW2Tzq0t377b54N2bMtXO/qiLa+6eRRmmC4qT3D4OnTGoT/U6O9aklQ/jTwbOtRMTTY8G0Ig==
 
 debug@^4.1.0, debug@^4.1.1, debug@^4.3.1:
   version "4.3.4"
@@ -3155,6 +3159,11 @@ jsrsasign@^10.8.2:
   resolved "https://registry.npmjs.org/jsrsasign/-/jsrsasign-10.9.0.tgz"
   integrity sha512-QWLUikj1SBJGuyGK8tjKSx3K7Y69KYJnrs/pQ1KZ6wvZIkHkWjZ1PJDpuvc1/28c1uP0KW9qn1eI1LzHQqDOwQ==
 
+jssha@^3.3.1:
+  version "3.3.1"
+  resolved "https://registry.npmjs.org/jssha/-/jssha-3.3.1.tgz"
+  integrity sha512-VCMZj12FCFMQYcFLPRm/0lOBbLi8uM2BhXPTqw3U4YAfs4AZfiApOoBLoN8cQE60Z50m1MYMTQVCfgF/KaCVhQ==
+
 kind-of@^6.0.2:
   version "6.0.3"
   resolved "https://registry.npmjs.org/kind-of/-/kind-of-6.0.3.tgz"
@@ -3450,6 +3459,11 @@ pkg-dir@^4.2.0:
   integrity sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==
   dependencies:
     find-up "^4.0.0"
+
+prando@^6.0.1:
+  version "6.0.1"
+  resolved "https://registry.npmjs.org/prando/-/prando-6.0.1.tgz"
+  integrity sha512-ghUWxQ1T9IJmPu6eshc3VU0OwveUtXQ33ZLXYUcz1Oc5ppKLDXKp0TBDj6b0epwhEctzcQSNGR2iHyvQSn4W5A==
 
 pretty-format@^29.0.0, pretty-format@^29.7.0:
   version "29.7.0"
@@ -3878,6 +3892,11 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
+symbol.inspect@^1.0.3:
+  version "1.0.3"
+  resolved "https://registry.npmjs.org/symbol.inspect/-/symbol.inspect-1.0.3.tgz"
+  integrity sha512-jOMxuIVWfYzzU6OtUMtuyEw3DgIDOJtYt+HdmeOR3xgAByko7SWuoYUQYbgCf6lUcl69Z6caXdVIMA3qqYk0Cw==
+
 tapable@^2.1.1, tapable@^2.2.0:
   version "2.2.1"
   resolved "https://registry.npmjs.org/tapable/-/tapable-2.2.1.tgz"
@@ -3930,6 +3949,13 @@ to-regex-range@^5.0.1:
   dependencies:
     is-number "^7.0.0"
 
+tonweb-mnemonic@1.0.1:
+  version "1.0.1"
+  resolved "https://registry.npmjs.org/tonweb-mnemonic/-/tonweb-mnemonic-1.0.1.tgz"
+  integrity sha512-YQAEXQHBHb0dnNy50bwIutXwyWa6Den7+cLcXWoG7ZClcqo4bjALOr6tnIqI+hs5jab+AGSsRjilxcp8ao/CpA==
+  dependencies:
+    tweetnacl "^1.0.3"
+
 ts-jest@^29.1.2:
   version "29.1.2"
   resolved "https://registry.npmjs.org/ts-jest/-/ts-jest-29.1.2.tgz"
@@ -3954,6 +3980,11 @@ ts-loader@^9.5.1:
     micromatch "^4.0.0"
     semver "^7.3.4"
     source-map "^0.7.4"
+
+tweetnacl@^1.0.3:
+  version "1.0.3"
+  resolved "https://registry.npmjs.org/tweetnacl/-/tweetnacl-1.0.3.tgz"
+  integrity sha512-6rt+RN7aOi1nGMyC4Xa5DdYiukl2UWCbcJft7YhxReBGQD7OAM8Pbxw6YMo4r2diNEA8FEmu32YOn9rhaiE5yw==
 
 type-detect@4.0.8:
   version "4.0.8"
@@ -4031,11 +4062,6 @@ v8-to-istanbul@^9.0.1:
     "@jridgewell/trace-mapping" "^0.3.12"
     "@types/istanbul-lib-coverage" "^2.0.1"
     convert-source-map "^2.0.0"
-
-varint@^6.0.0:
-  version "6.0.0"
-  resolved "https://registry.npmjs.org/varint/-/varint-6.0.0.tgz"
-  integrity sha512-cXEIW6cfr15lFv563k4GuVuW/fiwjknytD37jIOLSdSWuOI6WnO/oKwmP2FQTU2l01LP8/M5TSAJpzUaGe3uWg==
 
 vm-browserify@^1.1.2:
   version "1.1.2"
